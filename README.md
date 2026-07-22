@@ -17,6 +17,6 @@ I architect solutions from leading the planning and design phase of SDLC to Deli
 
 ## Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/daniel-adoboah-seesi-990715bb/
+- LinkedIn: https://www.linkedin.com/in/daniel-adoboah-seesi/
 - Email: adoboahseesi@gmail.com
 
